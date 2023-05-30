@@ -5,4 +5,4 @@
 ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=for-the-badge&logo=remix&logoColor=white)
 ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white)
 
-If you are newbie, you can check the Getting Started [here](Getting-started.md)
+If you are newbie, you can check the Getting Started [here](https://github.com/EdenSchoolFrance/edenadmin/wiki/Getting-started)
