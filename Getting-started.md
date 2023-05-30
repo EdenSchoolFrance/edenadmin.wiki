@@ -27,7 +27,7 @@ npm i
 
 ## Environment variable
 
-You can find required environment variable [here](Api.md#environement-variable)
+You can find required environment variable [here](https://github.com/EdenSchoolFrance/edenadmin/wiki/Api#environement-variable)
 
 ### Run it
 
@@ -49,7 +49,7 @@ npm i
 
 ## Environment variable
 
-You can find required environment variable [here](Client.md#environment-variable)
+You can find required environment variable [here](https://github.com/EdenSchoolFrance/edenadmin/wiki/Client#environment-variable)
 
 ### Run it
 
